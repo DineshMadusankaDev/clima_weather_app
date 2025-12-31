@@ -63,7 +63,7 @@ class _LoadingScreenState extends State<LoadingScreen> {
         if (!mounted) return;
 
         // Navigate to LocationScreen with the fetched data
-        Navigator.push(
+        Navigator.pushReplacement(
           context,
           MaterialPageRoute(
             builder: (context) {

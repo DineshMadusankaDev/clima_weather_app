@@ -33,6 +33,8 @@ class _LocationScreenState extends State<LocationScreen> {
         temperature = 0;
         cityName = '';
         weatherMessage = 'Error fetching data..';
+        weatherIcon = 'assets/cloud.json';
+        weatherMessage = 'Unable to get weather data ☹️';
         return;
       }
       double temp = weatherData['main']['temp'];
